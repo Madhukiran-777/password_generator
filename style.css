@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #1e293b;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 480px;
+    border: 1px solid #334155;
+}
+
+h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #38bdf8;
+    letter-spacing: -0.5px;
+}
+
+.result-container {
+    background: #0f172a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #334155;
+    position: relative;
+    overflow: hidden;
+}
+
+#result {
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+    word-break: break-all;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    flex: 1;
+    color: #f8fafc;
+}
+
+.btn {
+    border: none;
+    background: #38bdf8;
+    color: #0f172a;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+#clipboard {
+    padding: 0.5rem;
+    background: transparent;
+    color: #94a3b8;
+    margin-left: 1rem;
+}
+
+#clipboard:hover {
+    background: #1e293b;
+    color: #38bdf8;
+}
+
+.btn-large {
+    width: 100%;
+    padding: 1rem;
+    margin-top: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 14px rgba(56, 189, 248, 0.3);
+}
+
+.btn-large:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4);
+}
+
+.btn-large:active {
+    transform: translateY(0);
+}
+
+.strength-container {
+    margin-bottom: 2rem;
+    background: #0f172a;
+    padding: 1rem 1.25rem;
+    border-radius: 1rem;
+    border: 1px solid #334155;
+}
+
+.strength-label {
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+#strength-text {
+    font-weight: 700;
+}
+
+.strength-bar-container {
+    height: 6px;
+    background: #334155;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0%;
+    transition: all 0.4s ease;
+}
+
+.strength-bar.weak { width: 33.33%; background: #ef4444; box-shadow: 0 0 10px #ef4444; }
+.strength-bar.medium { width: 66.66%; background: #eab308; box-shadow: 0 0 10px #eab308; }
+.strength-bar.strong { width: 100%; background: #22c55e; box-shadow: 0 0 10px #22c55e; }
+
+.text-weak { color: #ef4444 !important; }
+.text-medium { color: #eab308 !important; }
+.text-strong { color: #22c55e !important; }
+
+.settings {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting label {
+    font-weight: 500;
+    color: #cbd5e1;
+}
+
+.length-setting {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.length-setting label {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#length-val {
+    color: #38bdf8;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #38bdf8;
+    cursor: pointer;
+    height: 6px;
+    background: #334155;
+    border-radius: 4px;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #38bdf8;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    accent-color: #38bdf8;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 1rem;
+    }
+    
+    .container {
+        padding: 1.5rem;
+    }
+}
